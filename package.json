@@ -1,0 +1,13 @@
+{
+  "name": "http-fundamentals",
+  "version": "1.0.0",
+  "description": "Hands-on examples for learning HTTP fundamentals",
+  "main": "14-practical-project/server.js",
+  "scripts": {
+    "start": "node 14-practical-project/server.js",
+    "dev": "node --watch 14-practical-project/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
